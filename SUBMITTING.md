@@ -167,3 +167,5 @@ Talk, don't read: a script written by an AI and read aloud doesn't count as a de
 - Re-read the step's README and ask Claude (in a thread of your Claude project) to explain whatever is unclear.
 - Still stuck, or found a prompt or a link that doesn't work? [Create an issue in the bootcamp repo](https://github.com/panaversity/learn-mcp/issues). Search the open issues first, name the step in the title, say what you tried, and never paste a key, a token or a connection string.
 - Issues are for questions only. Your work is still submitted from your fork, once, through the [submission form](https://forms.gle/u1m8F7UjDJxk3J9M6), never as a pull request and never as an issue.
+
+practice question Answers: 1B, 2D, 3A, 4C, 5D, 6C, 7B, 8D, 9B, 10A, 11D, 12C, 13A, 14C, 15D
